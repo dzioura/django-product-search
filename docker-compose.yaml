@@ -1,0 +1,21 @@
+services:
+  product_search:
+    build: ./product_search
+    env_file:
+      - ./.env-local
+    ports:
+      - "80:8000"
+    volumes:
+      - ./product_search/:/srv/app/
+    depends_on:
+      - db
+  db:
+    image: postgres:19-alpine
+    env_file:
+      - ./.env-local
+    volumes:
+      - postgres_data:/var/lib/postgresql
+
+volumes:
+  postgres_data:
+
