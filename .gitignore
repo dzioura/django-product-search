@@ -1,6 +1,14 @@
 # Mac General
 .DS_Store
 
+# Node and React
+node_modules/
+.pnp
+.pnp.js
+build/
+dist/
+out/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
