@@ -1,0 +1,457 @@
+[
+{
+  "model": "product.category",
+  "pk": 1,
+  "fields": {
+    "name": "Wire",
+    "created_at": "2026-12-05T22:25:21.874Z",
+    "modified_at": "2026-12-05T22:25:21.874Z"
+  }
+},
+{
+  "model": "product.category",
+  "pk": 2,
+  "fields": {
+    "name": "Pipe",
+    "created_at": "2026-12-05T22:25:30.380Z",
+    "modified_at": "2026-12-05T22:25:30.380Z"
+  }
+},
+{
+  "model": "product.category",
+  "pk": 3,
+  "fields": {
+    "name": "Nails",
+    "created_at": "2026-12-05T22:25:51.794Z",
+    "modified_at": "2026-12-05T22:25:51.794Z"
+  }
+},
+{
+  "model": "product.category",
+  "pk": 4,
+  "fields": {
+    "name": "Screws",
+    "created_at": "2026-12-05T22:25:56.972Z",
+    "modified_at": "2026-12-05T22:25:56.972Z"
+  }
+},
+{
+  "model": "product.category",
+  "pk": 5,
+  "fields": {
+    "name": "Lumber",
+    "created_at": "2026-12-05T22:26:06.355Z",
+    "modified_at": "2026-12-05T22:29:40.866Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 1,
+  "fields": {
+    "name": "White",
+    "created_at": "2026-12-05T22:26:25.461Z",
+    "modified_at": "2026-12-05T22:26:25.461Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 2,
+  "fields": {
+    "name": "Black",
+    "created_at": "2026-12-05T22:26:33.546Z",
+    "modified_at": "2026-12-05T22:26:33.546Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 3,
+  "fields": {
+    "name": "Plastic",
+    "created_at": "2026-12-05T22:26:37.339Z",
+    "modified_at": "2026-12-05T22:26:37.339Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 4,
+  "fields": {
+    "name": "Copper",
+    "created_at": "2026-12-05T22:26:43.408Z",
+    "modified_at": "2026-12-05T22:26:43.408Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 5,
+  "fields": {
+    "name": "Aluminium",
+    "created_at": "2026-12-05T22:27:13.654Z",
+    "modified_at": "2026-12-05T22:28:11.901Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 6,
+  "fields": {
+    "name": "Steel",
+    "created_at": "2026-12-05T22:28:24.417Z",
+    "modified_at": "2026-12-05T22:28:24.417Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 7,
+  "fields": {
+    "name": "Brass",
+    "created_at": "2026-12-05T22:28:31.574Z",
+    "modified_at": "2026-12-05T22:28:31.574Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 8,
+  "fields": {
+    "name": "Red",
+    "created_at": "2026-12-05T22:28:34.657Z",
+    "modified_at": "2026-12-05T22:28:34.657Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 9,
+  "fields": {
+    "name": "Pine",
+    "created_at": "2026-12-05T22:30:22.705Z",
+    "modified_at": "2026-12-05T22:30:22.705Z"
+  }
+},
+{
+  "model": "product.tag",
+  "pk": 10,
+  "fields": {
+    "name": "Outdoor",
+    "created_at": "2026-12-05T22:30:33.069Z",
+    "modified_at": "2026-12-05T22:30:33.069Z"
+  }
+},
+{
+  "model": "product.product",
+  "pk": 1,
+  "fields": {
+    "name": "2x6 Deck Board",
+    "description": "Good for decks, docks, and stairs.",
+    "price": "100.00",
+    "category": 5,
+    "created_at": "2026-12-05T22:35:37.160Z",
+    "modified_at": "2026-12-05T22:35:37.160Z",
+    "tags": [
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 2,
+  "fields": {
+    "name": "1x6 Shelf Board",
+    "description": "Best indoor shelf board you can get",
+    "price": "15.00",
+    "category": 5,
+    "created_at": "2026-12-05T22:36:15.469Z",
+    "modified_at": "2026-12-05T22:36:15.469Z",
+    "tags": [
+      9
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 3,
+  "fields": {
+    "name": "Deck Screws",
+    "description": "Screws that are perfect for Pine deck boards",
+    "price": "5.00",
+    "category": 4,
+    "created_at": "2026-12-05T22:37:47.982Z",
+    "modified_at": "2026-12-05T22:37:47.982Z",
+    "tags": [
+      7,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 4,
+  "fields": {
+    "name": "Drywall Screws",
+    "description": "Screws to secure drywall to the wood studs",
+    "price": "5.00",
+    "category": 4,
+    "created_at": "2026-12-05T22:38:50.787Z",
+    "modified_at": "2026-12-05T22:38:50.787Z",
+    "tags": [
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 5,
+  "fields": {
+    "name": "Roofing Nails",
+    "description": "Wide flat head to hold shingles in place",
+    "price": "10.00",
+    "category": 3,
+    "created_at": "2026-12-05T22:39:45.233Z",
+    "modified_at": "2026-12-05T22:39:45.233Z",
+    "tags": [
+      4,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 6,
+  "fields": {
+    "name": "Finishing Nails",
+    "description": "The invisible nail for the finishing touches",
+    "price": "15.00",
+    "category": 3,
+    "created_at": "2026-12-05T22:40:45.435Z",
+    "modified_at": "2026-12-05T22:40:45.435Z",
+    "tags": [
+      6
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 7,
+  "fields": {
+    "name": "Water Pipe",
+    "description": "1/2 inch tubing; works for hot or cold water lines.",
+    "price": "25.00",
+    "category": 2,
+    "created_at": "2026-12-05T22:42:03.158Z",
+    "modified_at": "2026-12-05T22:42:03.158Z",
+    "tags": [
+      4
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 8,
+  "fields": {
+    "name": "Drain Pipe",
+    "description": "Sink drain pipe lightweight",
+    "price": "16.00",
+    "category": 2,
+    "created_at": "2026-12-05T22:42:56.452Z",
+    "modified_at": "2026-12-05T22:42:56.452Z",
+    "tags": [
+      1,
+      2,
+      3,
+      8
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 9,
+  "fields": {
+    "name": "Low voltage wire",
+    "description": "Rated for 24 Volts",
+    "price": "37.00",
+    "category": 1,
+    "created_at": "2026-12-05T22:44:23.940Z",
+    "modified_at": "2026-12-05T22:44:23.940Z",
+    "tags": [
+      1,
+      2,
+      4,
+      8
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 10,
+  "fields": {
+    "name": "Wire Spool",
+    "description": "Soft, bendable solid wire",
+    "price": "70.00",
+    "category": 1,
+    "created_at": "2026-12-05T22:45:47.745Z",
+    "modified_at": "2026-12-05T22:45:47.745Z",
+    "tags": [
+      5,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 11,
+  "fields": {
+    "name": "4x4 Fence Post",
+    "description": "Sturdy Post for all your fencing needs",
+    "price": "55.00",
+    "category": 5,
+    "created_at": "2026-12-05T22:49:51.238Z",
+    "modified_at": "2026-12-05T22:49:51.238Z",
+    "tags": [
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 12,
+  "fields": {
+    "name": "Wood Screws",
+    "description": "Flat-head screws for lumber",
+    "price": "5.00",
+    "category": 4,
+    "created_at": "2026-12-05T22:50:16.807Z",
+    "modified_at": "2026-12-05T22:50:16.807Z",
+    "tags": [
+      4
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 13,
+  "fields": {
+    "name": "Concrete Screws",
+    "description": "Made for bricks and blocks",
+    "price": "9.00",
+    "category": 4,
+    "created_at": "2026-12-05T22:51:03.752Z",
+    "modified_at": "2026-12-05T22:51:03.752Z",
+    "tags": [
+      6,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 14,
+  "fields": {
+    "name": "Gas Pipe",
+    "description": "Natural gas or propane lines",
+    "price": "33.00",
+    "category": 2,
+    "created_at": "2026-12-05T22:51:49.175Z",
+    "modified_at": "2026-12-05T22:51:49.175Z",
+    "tags": [
+      2,
+      6
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 15,
+  "fields": {
+    "name": "Fence Wire",
+    "description": "Wire to keep livestock fenced in.",
+    "price": "77.00",
+    "category": 1,
+    "created_at": "2026-12-05T22:52:44.026Z",
+    "modified_at": "2026-12-05T22:52:44.026Z",
+    "tags": [
+      6,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 16,
+  "fields": {
+    "name": "Speaker Wiire",
+    "description": "Wire to power your speakers",
+    "price": "4.00",
+    "category": 1,
+    "created_at": "2026-12-05T22:53:15.928Z",
+    "modified_at": "2026-12-05T22:53:15.928Z",
+    "tags": [
+      2,
+      4,
+      8
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 17,
+  "fields": {
+    "name": "Plywood Sheet",
+    "description": "Genuine hardwood plywood can be painted or stained. This product is perfect for woodworking and many projects. This product is long lasting and light weight.",
+    "price": "54.00",
+    "category": 5,
+    "created_at": "2026-12-05T22:55:26.937Z",
+    "modified_at": "2026-12-05T22:55:26.937Z",
+    "tags": [
+      9,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 18,
+  "fields": {
+    "name": "Charlotte Pipe",
+    "description": "PVC Schedule 40 Pipe is dual marked and can be used in DWV and pressure applications. Gradual sloping fittings are used for DWV applications. Sharply angled pressure fittings must be used for pressure. PVC Schedule 40 is highly durable, with high tensile and impact strength. It is easy to install and has better sound deadening qualities than PVC Schedule 40 Foam Core and ABS Foam Core. Installation requires the use of primer and solvent cement. Charlotte Pipe products are manufactured in the USA.",
+    "price": "10.00",
+    "category": 2,
+    "created_at": "2026-12-05T22:56:45.713Z",
+    "modified_at": "2026-12-05T22:56:45.713Z",
+    "tags": [
+      1,
+      3
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 19,
+  "fields": {
+    "name": "Strong Drive",
+    "description": "Best-in-class, load-tested fasteners; Strong-Drive structural fasteners are engineered and extensively tested to efficiently meet your most demanding wood and metal applications. Stronger can also be faster. The Strong-Drive family is designed to install easier than other fastening methods, which saves time and money.",
+    "price": "35.00",
+    "category": 3,
+    "created_at": "2026-12-05T22:57:50.092Z",
+    "modified_at": "2026-12-05T22:57:50.092Z",
+    "tags": [
+      6,
+      10
+    ]
+  }
+},
+{
+  "model": "product.product",
+  "pk": 20,
+  "fields": {
+    "name": "Metal Framing Nail",
+    "description": "The DWRHS10D131 3 in. x 0.131 in. Framing Nails are part of the DEWALT family of tools and fasteners. DEWALT has a well-earned reputation for designing and manufacturing many of the world's most reliable and best-performing professional-grade power tools. Every product is forged with DEWALT's unwavering commitment to producing tools and accessories that can withstand harsh jobsite conditions and meet the unyielding day-to-day demands of professional contractors.",
+    "price": "60.00",
+    "category": 3,
+    "created_at": "2026-12-05T22:59:39.503Z",
+    "modified_at": "2026-12-05T22:59:39.503Z",
+    "tags": [
+      6
+    ]
+  }
+}
+]

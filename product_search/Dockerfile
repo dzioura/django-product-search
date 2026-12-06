@@ -9,17 +9,14 @@ RUN pip install --upgrade pip
 
 RUN apk add --no-cache \
   gcc \
-  libpq-dev \
-  postgresql-client
+  libpq-dev
 
 COPY ./requirements.txt .
 RUN pip install -r requirements.txt
-
-COPY ./entrypoint.sh .
 
 
 # On a production project you would only copy the files that are needed.
 # I'm not going to have much extra files here so taking Dockerfile along for the ride is fine.
 COPY . . 
 
-ENTRYPOINT ["/srv/app/entrypoint.sh"]
+CMD ["python", "manage.py", "runserver", "0.0.0.0:8000"]
